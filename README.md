@@ -1,5 +1,6 @@
 # 💫 About Me:
-👋 Hi, I'm Syam Prasad<br>BSc Computer Science Graduate | Aspiring Data Analyst 📊<br>I'm a BSc Computer Science graduate interested in Data Analytics, Business Intelligence, and software development.<br>I’m currently building practical skills in Python, SQL, Excel, Power BI, and data visualization through projects, assignments, practice work, assessments, and internship experience.
+👋 Hi! I'm Syamprasad, B.Sc. Computer Science graduate passionate about Data Analytics and Business Intelligence. I enjoy analyzing data, discovering meaningful insights, and creating interactive dashboards using various data analytics tools.
+
 
 
 ## 🌐 Socials:
